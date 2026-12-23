@@ -1,12 +1,12 @@
 # PageNest
 
-![PageNest hero](assets/hero.png)
+![PageNest hero](assets/hero.svg)
 
 **Docs & databases, nested together.** A local-first workspace — block-editor
 pages with backlinks and version history, plus table / board / gallery /
 calendar databases — in **one HTML file**. No server, no account, no tracking.
 
-![PageNest logo](assets/logo.png)
+![PageNest logo](assets/logo.svg)
 
 ## Why PageNest
 

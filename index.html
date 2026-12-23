@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PageNest — Docs &amp; Database Workspace</title><meta name="description" content="Local-first nested pages, block editor with backlinks and versions, plus table/board/gallery/calendar databases in one HTML file.">
-<meta property="og:title" content="PageNest — Docs &amp; Database Workspace"><meta property="og:description" content="Docs and databases that nest together. Backlinks, versions, trash and Markdown — offline and private."><meta property="og:image" content="assets/social-preview.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="assets/social-preview.png">
+<meta property="og:title" content="PageNest — Docs &amp; Database Workspace"><meta property="og:description" content="Docs and databases that nest together. Backlinks, versions, trash and Markdown — offline and private."><meta property="og:image" content="assets/hero.svg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="assets/hero.svg">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; worker-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer">
 <link rel="icon" href="assets/logo.svg"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#f7f5f0"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes">
 <style>
@@ -306,7 +306,7 @@ function blockHTML(b,num=1){const ta=`<textarea data-block="${b.id}" rows="${Mat
   <button class="del" data-dupblock="${b.id}" aria-label="Duplicate block" title="Duplicate block">⧉</button><button class="del" data-del="${b.id}" aria-label="Delete block">✕</button></div>`;}
 function renderPage(p){const isDb=!!p.database;
  $("#content").innerHTML=`
- <div class="cover" aria-hidden="true"><img src="assets/hero-art.png" alt="" onerror="this.remove()"><span>${esc(p.icon)}</span></div>
+ <div class="cover" aria-hidden="true"><img src="assets/hero.svg" alt="" onerror="this.remove()"><span>${esc(p.icon)}</span></div>
  <label class="skip" for="pageTitle">Page title</label><input id="pageTitle" value="${esc(p.title)}" placeholder="Untitled">
  <div class="meta"><span>Edited ${new Date(p.updated).toLocaleString()}</span><span>${isDb?p.database.rows.length+" rows":words(p)+" words · "+(p.blocks||[]).length+" blocks · "+Math.max(1,Math.round(words(p)/200))+" min read"}</span><span>Stored locally</span>
  ${p.parentId?`<span>↳ under <button class="wikilink" data-go="${p.parentId}">${esc(state.pages.find(x=>x.id===p.parentId)?.title||"parent")}</button></span>`:""}</div>
